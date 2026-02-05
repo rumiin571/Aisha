@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Hostel Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Smart Hostel Management System</h1>
+  <nav>
+    <a onclick="showPage('home')">Home</a>
+    <a onclick="showPage('about')">About</a>
+    <a onclick="showPage('services')">Services</a>
+    <a onclick="showPage('rooms')">Rooms</a>
+    <a onclick="showPage('contact')">Contact</a>
+    <a onclick="showPage('login')">Login</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+<div id="home" class="container active">
+  <h2>Welcome</h2>
+  <p>Smart Hostel Management System helps manage hostel operations digitally.</p>
+  <div class="static-img">
+    <img src="vee.jpeg" alt="Smart hostel Management system" style="width: 200px">
+  </div>
+</div>
+
+<!-- ABOUT -->
+<div id="about" class="container">
+  <h2>About Us</h2>
+  <p>This system reduces paperwork and improves efficiency in hostels.</p>
+  <div class="static-img">
+    <img src="jee.jpeg" alt="Smart hostel about" style="width: 200px">
+  </div>
+</div>
+
+<!-- SERVICES -->
+<div id="services" class="container">
+  <h2>Our Services</h2>
+  <ul>
+    <li>Student Registration</li>
+    <li>Room Allocation</li> 
+    <li>Fee Management</li>
+    <li>Security Records</li>
+  </ul>
+  <div class="static-img">
+    <img src="gee.jpeg" alt="smart hostel Services" style="width: 200px;">
+  </div>
+</div>
+
+<!-- ROOMS -->
+<div id="rooms" class="container">
+  <h2>Our Rooms</h2>
+  <div id="roomList" class="rooms-grid"></div>
+</div>
+
+<!-- CONTACT -->
+<div id="contact" class="container">
+  <h2>Contact Us</h2>
+  <input type="text" id="contactName" placeholder="Your Name">
+  <input type="email" id="contactEmail" placeholder="Your Email">
+  <textarea id="contactMessage" placeholder="Your Message"></textarea>
+  <button id="sendMsgBtn">Send Message</button>
+  <p id="contactMsg"></p>
+</div>
+
+<!-- LOGIN -->
+<div id="login" class="container">
+  <h2>Login</h2>
+  <input type="text" id="username" placeholder="Username">
+  <input type="password" id="password" placeholder="Password">
+  <button id="loginBtn">Login</button>
+  <p id="msg"></p>
+</div>
+
+<footer>
+  <p>© 2026 Smart Hostel Management System</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
